@@ -8,7 +8,7 @@ import {
   DropdownMenuTrigger,
 } from "@/src/components/ui/dropdown-menu";
 
-type DialogType = "create" | "upload";
+type DialogType = "upload";
 
 export function AdminActionsMenu({
   onSelect,
@@ -24,9 +24,6 @@ export function AdminActionsMenu({
           </Button>
         </DropdownMenuTrigger>
         <DropdownMenuContent align="end">
-          <DropdownMenuItem onSelect={() => onSelect("create")}>
-            Criar documento
-          </DropdownMenuItem>
           <DropdownMenuItem onSelect={() => onSelect("upload")}>
             Upload de documento
           </DropdownMenuItem>
